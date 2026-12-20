@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>飞星纪 · Flying Stars — Yiksze</title>
+<meta name="description" content="《飞星纪》里的模型和镜头。Explore the geometry of Flying Stars, a short film inspired by The Three-Body Problem.">
+<meta name="theme-color" content="#0c0f13">
+<style>
+:root{color-scheme:dark;--paper:#f2ede4;--dim:#b2b7bc;--c:#e9bd88;--line:#ffffff28;--night:#0c0f13}
+*{box-sizing:border-box}body,figure,h1,h2,p{margin:0}body{font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;background:var(--night);color:var(--paper)}
+a{color:inherit;text-decoration:none}a:hover{color:var(--c)}button{color:inherit;background:none;border:0;font:inherit;padding:0;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid #ffdc9d;outline-offset:4px}
+header,footer,.row,.actions,.side{display:flex;align-items:center;justify-content:space-between;gap:20px}
+header,main,footer{width:min(92%,1380px);margin:auto}
+header{height:72px}.brand,.kicker,.small,.time,code{font:12px/1.55 ui-monospace,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase}
+.brand{font:600 14px system-ui;letter-spacing:.23em;display:flex;align-items:center;gap:12px}.brand svg{width:36px}.kicker,.time{color:var(--c)}.side{gap:26px;font-size:14px}
+#lang{border:1px solid var(--line);padding:3px 13px;border-radius:30px}
+.hero{position:relative;isolation:isolate;background:#222}.hero>img{display:block;width:100%;height:auto}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(0deg,#08090cc2,transparent 45%),radial-gradient(ellipse at 2% 104%,#08090ce6,transparent 53%)}
+h1{position:absolute;bottom:9%;left:5%;z-index:1;line-height:1;color:white}
+h1 img{width:clamp(170px,29vw,410px);display:block}h1 span{display:block;font:400 clamp(11px,1.3vw,21px) Georgia,serif;text-align:center;letter-spacing:.46em;padding-left:.46em;margin-top:15px}
+.by{position:absolute;z-index:1;bottom:6%;right:3%;text-align:right;font-size:11px;color:#fff}
+.lead{display:grid;grid-template-columns:1.65fr 1fr;gap:4vw;align-items:center;padding:46px 0 58px}
+h2{font:400 clamp(28px,3.2vw,51px)/1.25 Georgia,"Songti SC","Noto Serif CJK SC",serif;text-wrap:balance}
+.lead p,.detail p,footer{color:var(--dim)}.lead p{max-width:680px;margin-top:17px;line-height:1.85}
+.actions{align-items:stretch;flex-direction:column;gap:10px;justify-self:end;width:min(100%,320px)}
+.cta{display:flex;align-items:center;justify-content:space-between;border:1px solid var(--line);font-size:15px;padding:12px 21px;gap:10px}
+.cta:first-child{background:var(--c);color:#15100d;border:1px solid var(--c);font-weight:600}.cta:first-child:hover{background:#ffce97}
+section{border-top:1px solid var(--line);padding:36px 0 54px}
+.row{margin-bottom:27px;align-items:baseline}.row .small{color:var(--dim)}
+.stage{display:grid;grid-template-columns:minmax(0,2.2fr) 1fr;gap:clamp(20px,3vw,56px);align-items:center}
+.stage img{width:100%;display:block;aspect-ratio:2.4;object-fit:cover}.detail h2{font-size:clamp(25px,2.7vw,40px);margin:10px 0 14px}.detail p{font-size:15px;line-height:1.7}.detail a{display:inline-block;color:var(--c);font-size:14px;border-bottom:1px solid;margin-top:19px}
+.strip{display:grid;grid-template-columns:repeat(9,1fr);gap:10px;margin-top:24px}.strip button{color:var(--dim);text-align:left;font:12px ui-monospace,monospace;letter-spacing:.09em}
+.strip img{display:block;width:100%;aspect-ratio:1.8;object-fit:cover;opacity:.56;margin-bottom:8px;border-bottom:3px solid transparent;padding-bottom:4px}
+.strip button[aria-pressed="true"],.strip button:hover{color:var(--c)}.strip [aria-pressed="true"] img,.strip button:hover img{opacity:1;border-color:currentColor}
+.models{margin-top:26px}.models a{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.25fr 1fr auto;gap:16px;padding:17px 0;align-items:center}.models code{letter-spacing:0;text-transform:none;font-size:14px;color:var(--dim);overflow-wrap:anywhere}.models b{font-weight:400}.models .time{text-align:right}
+footer{border-top:1px solid var(--line);font-size:13px;padding:25px 0 46px}.note{font-size:14px;color:var(--dim);margin-top:20px}
+[hidden]{display:none!important}
+@media(max-width:780px){header{height:60px}.hero>img{height:clamp(235px,54vw,380px);object-fit:cover;object-position:53% center}.hero:after{background:linear-gradient(0deg,#090b10da,transparent 62%)}h1{bottom:8%}h1 img{width:clamp(120px,34vw,220px)}h1 span{font-size:10px;letter-spacing:.24em;margin-top:9px}.by{display:none}
+.lead,.stage{grid-template-columns:1fr}.lead{padding:24px 0 34px;gap:22px}.actions{width:100%;display:grid;grid-template-columns:1fr 1fr;justify-self:start}.cta{font-size:14px;padding:10px 14px}
+.strip{display:flex;overflow:auto;padding:4px 0 10px;scroll-snap-type:x proximity}.strip button{flex:0 0 26%;scroll-snap-align:start}.detail{min-height:165px}.detail h2{margin:3px 0 5px}.detail a{margin-top:10px}.row{margin-bottom:17px;flex-wrap:wrap;gap:6px}.models a{grid-template-columns:1fr auto auto;gap:6px}.models code{grid-row:2;grid-column:1/-1;font-size:13px}footer{align-items:start;flex-direction:column;gap:10px}section{padding:27px 0}.side{gap:14px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="./"><svg viewBox="0 0 50 25" fill="none" stroke="#edc393" aria-hidden="true"><circle cx="12" cy="12.5" r="10"/><circle cx="28" cy="12.5" r="6" fill="#edc393"/><circle cx="42" cy="12.5" r="3.5"/></svg>YIKSZE</a>
+<div class="side"><a href="https://github.com/yiksze/flying-stars-3d">GitHub ↗</a><button id="lang" type="button">English</button></div>
+</header>
+<main>
+<div class="hero"><img alt="Three suns above the sundial" src="zenith.jpg" width="1608" height="670"><h1><img src="eclipse.svg" alt="飞星纪"><span>FLYING STARS</span></h1><div class="by small">S22　/　01:31:01<br>2.40 ∶ 1　 ·　24 FPS</div></div>
+<div class="lead">
+<div><h2 data-en="Can a sundial tell time under three suns?">三颗太阳下，日晷还能报时吗？</h2>
+<p data-en="A three-minute short inspired by Liu Cixin’s The Three-Body Problem. Follow the shadows across the paving, then build the instrument that cast them. Made with Python, Blender, GLSL and GPT-6.3 Astra.">《飞星纪》是受刘慈欣《三体》启发的三分钟独立短片。顺着石板上的影子找到日晷，再亲手拆开它的结构。项目使用了 Python、Blender、GLSL 和 GPT-6.3 Astra</p></div>
+<div class="actions"><a class="cta" href="https://github.com/yiksze/flying-stars-3d/archive/refs/heads/main.zip"><span data-en="Download ZIP">下载模型与源码</span> ↓</a><a class="cta" href="#gallery"><span data-en="Explore stills">按镜头浏览</span> ↘</a></div></div>
+<section id="gallery"><div class="row"><span class="kicker" data-en="01  /  Shot index">01　/　镜头索引</span><span class="small">09 STILLS　 ·　44 SHOTS　 ·　03:00</span></div>
+<div class="stage"><a id="enlarge" href="sundial.jpg"><img id="frame" src="sundial.jpg" alt="Sundial shadows"></a>
+<div class="detail" aria-live="polite"><span id="time" class="time">S23　/　01:34:04</span><h2 id="name">日晷的影子</h2><p id="desc">三道影子从同一个底座伸出去。石板间的缝隙正好可以用来比较方向</p><a id="code" href="https://github.com/yiksze/flying-stars-3d/blob/main/tools/sundial.py">sundial.py ↗</a></div></div>
+<div class="strip" id="strip"></div>
+</section>
+<section><div class="row"><span class="kicker" data-en="02  /  Geometry">02　/　模型档案</span><span class="small">GLTF 2.0　 ·　GLB</span></div>
+<h2 data-en="Build the instruments">从一座日晷开始</h2>
+<p class="note" data-en="Extract the complete ZIP and run python sample.py from its root. Import Sundial.glb into Blender. The scripts below rebuild each mesh independently with NumPy and SciPy. Counts are in triangles.">把完整压缩包解压，在根目录运行 python sample.py 即可得到能导入 Blender 的 Sundial.glb。安装 NumPy 和 SciPy 后可用以下脚本分别建模，右侧为三角面数</p>
+<div class="models" id="models"></div>
+<a class="cta" href="https://github.com/yiksze/flying-stars-3d#readme"><span data-en="Setup and shader notes">使用说明和着色器测试</span> ↗</a>
+</section>
+</main>
+<footer><span>YIKSZE　 /　梁亦诗</span><span data-en="An independent fan project. Selected geometry and shaders.">独立同人短片 · 收录部分模型和着色器</span></footer>
+<script>
+const git='https://github.com/yiksze/flying-stars-3d/blob/main/';
+const shots=[
+['pendulum',5,566,'山间的巨摆','The pendulum','横跨山谷的两条支架给出了摆锤的尺度。摆锤下方留了一线天光','Two supports span the valley. A sliver of light beneath the bob separates it from the ground.',null],
+['ice',10,1272,'冰面','The ice','镜头靠近冰面。反光在裂缝之间断开，露出一块块浮冰的边缘','Reflected light breaks along the cracks and traces the edges of each floating sheet.',null],
+['shutter',21,2088,'闭合','Closing the hatch','舱门合拢时，叠在一起的金属叶片把天空切成一个小多边形','The overlapping leaves of the hatch reduce the sky to a small polygon.','tools/hatch.py'],
+['zenith',22,2185,'三日凌空','Three suns','先看天上的光源，再切换到下一镜，找出每一道影子对应的太阳','Look at the three light sources, then match each one to its shadow in the next shot.','tools/sundial.py'],
+['sundial',23,2260,'日晷的影子','Reading the shadows','三道影子从同一个底座伸出去。石板间的缝隙正好可以用来比较方向','Three shadows spread from the same base. The joints in the paving give a fixed reference for their angles.','tools/sundial.py'],
+['tides',30,2988,'失重的观测仪','The tide gauge','锁链离开了水面。模型保留了观测仪的初始姿态，方便逐个检查配重','The chain lifts off the water. The model keeps the gauge in its initial pose so its counterweights can be inspected.','tools/gauge.py'],
+['fault',37,3549,'断层','The fault','两侧标尺分别导出，可以把它们沿断层拉开，观察刻度的相对位置','The two markers export separately. Move them apart to see how the scales align across the gap.','tools/fault.py'],
+['moon',42,4079,'巨月','The new moon','月面的凹坑和山脊由程序生成。放大球体边缘，就能看到轮廓的细微起伏','Procedural craters and ridges break up the silhouette. Zoom in on the limb to see their relief.','tools/moon.py'],
+['ruins',43,4140,'巨摆遗址','The ruins','开场时悬在山谷上方的摆锤已经落地。抬头看，月球占据了原先的天空','The pendulum from the opening now lies on the ground. A new moon fills the sky above it.','shaders/lunar41F.frag']];
+const models=[
+['日晷和石板','Sundial & paving','sundial','256,816 + 1,346,184'],
+['舱门','Hatch','hatch','1,361,376'],['受热变形','Heat deformation','heat','379,336'],['观测仪','Tide gauge','gauge','624,304'],['断层标尺','Fault markers','fault','187,100 × 2'],['巨月','Moon','moon','4,194,304']];
+let en=0,current=4;const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,'0');
+function choose(i){current=i;const s=shots[i],k=s[2];$('frame').src=$('enlarge').href=s[0]+'.jpg';$('frame').alt=$('name').textContent=s[3+en];$('time').textContent='S'+pad(s[1])+'　/　'+[Math.floor(k/1440),Math.floor(k/24)%60,k%24].map(pad).join(':');$('desc').textContent=s[5+en];$('code').textContent=s[7]?s[7].split('/').pop()+' ↗':(en?'Full still ↗':'查看剧照 ↗');$('code').href=s[7]?git+s[7]:s[0]+'.jpg';[...$('strip').children].forEach((b,j)=>{b.setAttribute('aria-pressed',String(j===i));b.setAttribute('aria-label',shots[j][3+en])})}
+shots.forEach((s,i)=>{const b=document.createElement('button'),m=new Image();m.src=s[0]+'.jpg';m.alt='';b.append(m,'S'+pad(s[1]));b.onclick=()=>choose(i);$('strip').append(b)});
+function render(){document.documentElement.lang=en?'en':'zh-Hans';$('lang').textContent=en?'中文':'English';document.querySelectorAll('[data-en]').forEach(e=>{e.dataset.zh??=e.textContent;e.textContent=en?e.dataset.en:e.dataset.zh});$('models').replaceChildren();models.forEach(r=>{const a=document.createElement('a');a.href=git+'tools/'+r[2]+'.py';['b','code','span','span'].forEach((t,i)=>{const n=document.createElement(t);n.textContent=[r[en],'python tools/'+r[2]+'.py'+(r[2]==='heat'?' 45':''),r[3],'↗'][i];if(i===2)n.className='time';a.append(n)});$('models').append(a)});choose(current)}
+$('lang').onclick=()=>{en=1-en;render()};render()
+</script>
+</body></html>

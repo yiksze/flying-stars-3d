@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3920" height="1140" viewBox="0 0 3920 1140">
+<g transform="translate(60 70)">
+<path fill="white" d="M -10 123 H 522 C 421 502 542 781 909 857 L 946 678 H 956 V 913 C 537 839 369 525 471 141 H -10 Z"/>
+<path fill="white" d="M 863 116 H 926 Q 780 291 540 408 Q 745 276 863 116 Z"/>
+<path fill="white" d="M 540 408 Q 779 478 921 613 H 846 Q 727 503 540 408 Z"/>
+</g>
+<g transform="translate(1460 70)">
+<path stroke="white" stroke-linejoin="round" stroke-width="23" fill="none" d="M 500 46 C 616.53 46 711 140.47 711 257 C 711 373.53 616.53 468 500 468 C 383.47 468 289 373.53 289 257 C 289 140.47 383.47 46 500 46 Z"/>
+<path stroke="white" stroke-linejoin="round" stroke-width="13" fill="none" d="M 135 257 H 865"/>
+<path stroke="white" stroke-linejoin="round" stroke-width="18" fill="none" d="M 183 599 H 891"/>
+<path stroke="white" stroke-linejoin="round" stroke-width="18" fill="none" d="M 167 754 H 833"/>
+<path fill="white" d="M 211 486 H 259 Q 199 629 29 734 Q 159 608 211 486 Z"/>
+<path fill="white" d="M 492 461 H 508 L 524 911 H 476 Z"/>
+<path stroke="white" stroke-linejoin="round" stroke-width="21" fill="none" d="M 7 906 H 993"/>
+</g>
+<g transform="translate(2860 70)">
+<path fill="white" d="M 291 65 H 345 L 70 408 H 275 L 249 430 H 7 Z"/>
+<path fill="white" d="M 378 240 H 434 L 108 644 L 400 601 V 618 L 15 703 Z"/>
+<path fill="white" d="M 11 852 L 413 758 V 774 L 11 907 Z"/>
+<path fill="white" d="M 495 123 H 874 V 472 H 527 V 680 C 527 935 913 932 962 662 H 976 C 965 989 479 1001 479 677 V 453 H 827 V 141 H 495 Z"/>
+</g>
+</svg>
