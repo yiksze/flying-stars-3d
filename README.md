@@ -14,6 +14,8 @@ An independent short inspired by Liu Cixin’s *The Three-Body Problem*. This co
 
 **[下载模型与源码 / Download ZIP](https://github.com/yiksze/flying-stars-3d/archive/refs/heads/main.zip)**　·　[建模 / Models](tools)　·　[GLSL](shaders)　·　[片尾字形 / Lettering](docs/eclipse.svg)
 
+**[44 镜完整复现提示词 / Shot-by-shot reconstruction prompt](PROMPT.md)**　·　含时间码、镜头调度、声画同步和交片检查。
+
 ## 先打开日晷　/　Start with the sundial
 
 解压整个项目，在根目录运行下方命令，再从 Blender 的 glTF 2.0 导入菜单中打开 `Sundial.glb`。只需要带 lzma 的 Python 3，脚本会合并两段数据并自动核对文件。
